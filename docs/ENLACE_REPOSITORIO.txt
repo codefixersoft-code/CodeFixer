@@ -1,0 +1,17 @@
+ENLACE DEL REPOSITORIO GIT DE CODEFIXER
+======================================
+
+URL: [PEGAR AQUÍ LA URL REAL DEL REPOSITORIO CREADO POR EL EQUIPO]
+
+Este paquete NO afirma tener un repositorio remoto. Después de crear un repositorio en GitHub, copia el enlace aquí.
+Ejemplo de formato (NO es un enlace real de este proyecto): https://github.com/USUARIO/codefixer-react
+
+Comandos en terminal desde la carpeta del proyecto:
+  git init
+  git add .
+  git commit -m "feat: implementar modulo frontend CodeFixer en React"
+  git branch -M main
+  git remote add origin https://github.com/TU-USUARIO/TU-REPOSITORIO.git
+  git push -u origin main
+
+Nota: es necesario tener Git instalado, configurar usuario/email y haber creado el repositorio remoto.

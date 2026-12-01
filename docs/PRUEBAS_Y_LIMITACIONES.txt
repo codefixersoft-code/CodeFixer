@@ -1,0 +1,11 @@
+VALIDACIONES REALIZADAS
+- Archivos JSX, CSS, JSON y configuración presentes.
+- Sintaxis de módulos JavaScript de análisis y almacenamiento validada con Node.
+- Prueba de reglas locales: el ejemplo de JavaScript produce 2 hallazgos (var y console.log).
+- Revisión estática de importaciones/componentes realizada.
+
+NO REALIZADAS EN ESTE ENTORNO
+- npm install no terminó debido a limitaciones de acceso/tiempo de red.
+- Por ello, no se pudo ejecutar npm run build ni validar visualmente React en el navegador.
+- El aprendiz deberá ejecutar npm install, npm run dev y npm run build en su equipo.
+- El usuario debe crear su propio repositorio remoto GitHub y completar el enlace.
